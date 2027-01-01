@@ -60,42 +60,91 @@ In autumn 2026 I redesigned the website of Kuopion Perinnetuote Oy, a traditiona
 
 ## Before and after
 
-Screenshots of the old site are in the `files/vanhat-kuvat/` folder. Files in `files/` ending in `-uusi` show the new site.
+The old and new pages do not match one to one: some pages were merged, renamed or added. This is how the content moved:
 
-### Front page
-| Before | After |
-|---|---|
-| ![Front page before](files/vanhat-kuvat/etusivu.jpg) | ![Front page after](files/etusivu-uusi.jpg) |
+| Old page | New page | What happened |
+|---|---|---|
+| Etusivu (Front page) | Etusivu | Redesigned |
+| Maku on paras myyntimies | Tarinamme (Our Story) | Replaced by a new page |
+| Kalatuotteet (Fish Products) | Kalatuotteet | Redesigned |
+| Lämmitysohje (Reheating guide) | Kalakukot (Fish Pies) | Guide merged into a new, wider page |
+| Pop-up myyntipisteet (Pop-up sales points) | Pop-up myyntipisteet | Redesigned |
+| – | Yhteystiedot (Contact) | New page |
 
-### Our Story
-The old "Maku on paras myyntimies" page was replaced by the new Our Story page.
+The screenshots show full pages, so they are long. Click a page name to open it.
 
-| Before | After |
-|---|---|
-| ![Our Story before](files/vanhat-kuvat/tarinamme.jpg) | ![Our Story after](files/tarinamme-uusi.jpg) |
+### New site
 
-### Fish Products
-| Before | After |
-|---|---|
-| ![Fish Products before](files/vanhat-kuvat/kalatuotteet.jpg) | ![Fish Products after](files/kalatuotteet-uusi.jpg) |
+<details>
+<summary><b>Front page (Etusivu)</b></summary>
 
-### Fish Pies
-The old separate reheating guide page is now part of the new Fish Pies page.
+![Front page (Etusivu)](files/etusivu-uusi.jpg)
 
-| Before | After |
-|---|---|
-| ![Reheating guide before](files/vanhat-kuvat/lammitysohje.jpg) | ![Fish Pies after](files/kalakukot-uusi.jpg) |
+</details>
 
-### Pop-up sales points
-| Before | After |
-|---|---|
-| ![Pop-up before](files/vanhat-kuvat/popup.jpg) | ![Pop-up after](files/popup-uusi.jpg) |
+<details>
+<summary><b>Our Story (Tarinamme)</b></summary>
 
-### Contact
-![Contact after](files/yhteystiedot-uusi.jpg)
+![Our Story (Tarinamme)](files/tarinamme-uusi.jpg)
 
-### Footer
-![Footer after](files/footer-uusi.jpg)
+</details>
+
+<details>
+<summary><b>Fish Products (Kalatuotteet)</b></summary>
+
+![Fish Products (Kalatuotteet)](files/kalatuotteet-uusi.jpg)
+
+</details>
+
+<details>
+<summary><b>Fish Pies (Kalakukot)</b></summary>
+
+![Fish Pies (Kalakukot)](files/kalakukot-uusi.jpg)
+
+</details>
+
+The remaining pages can be seen on the live site: [Pop-up sales points](https://perinnetuote.fi/kiertavat-myyjat/) and [Contact](https://perinnetuote.fi/yhteystiedot/).
+
+**Footer on all pages**
+
+![New footer](files/footer-uusi.jpg)
+
+### Old site
+
+<details>
+<summary><b>Old front page (Etusivu)</b></summary>
+
+![Old front page (Etusivu)](files/vanhat-kuvat/etusivu.jpg)
+
+</details>
+
+<details>
+<summary><b>Maku on paras myyntimies</b></summary>
+
+![Maku on paras myyntimies](files/vanhat-kuvat/tarinamme.jpg)
+
+</details>
+
+<details>
+<summary><b>Old fish products (Kalatuotteet)</b></summary>
+
+![Old fish products (Kalatuotteet)](files/vanhat-kuvat/kalatuotteet.jpg)
+
+</details>
+
+<details>
+<summary><b>Reheating guide (Lämmitysohje)</b></summary>
+
+![Reheating guide (Lämmitysohje)](files/vanhat-kuvat/lammitysohje.jpg)
+
+</details>
+
+<details>
+<summary><b>Old pop-up sales points (Pop-up myyntipisteet)</b></summary>
+
+![Old pop-up sales points (Pop-up myyntipisteet)](files/vanhat-kuvat/popup.jpg)
+
+</details>
 
 ## Code examples
 
