@@ -3,7 +3,7 @@
 In autumn 2026 I redesigned the website of Kuopion Perinnetuote Oy, a traditional Finnish fish products company from Kuopio. This repository explains what the site looked like before, what I changed and why.
 
 **Website:** https://perinnetuote.fi
-**Author:** [your name]
+**Author:** Viivi Väisänen
 **Tools:** WordPress, Divi theme, custom CSS and JavaScript
 
 > This repository does not contain the website's source code. It includes before/after screenshots and examples of code I wrote.
@@ -13,13 +13,10 @@ In autumn 2026 I redesigned the website of Kuopion Perinnetuote Oy, a traditiona
 ## Starting point
 
 - The site was slow: images on the front page added up to about 26 MB.
-- Styles and content were scattered across many places.
 - Images were large, unoptimized PNG and JPG files, some several megabytes each.
 - YouTube videos loaded on every page visit, even if nobody watched them.
 - The site still had an outdated Google Analytics (UA) tag and a Facebook pixel that were no longer needed.
 - Some expired Great Taste 2019 badges were still shown (a badge is valid for 3 years).
-- Some pages were built as one large code block, which made them hard to edit.
-- Custom CSS for all pages was mixed together in one place with no structure.
 
 ## Goals
 
@@ -56,26 +53,51 @@ In autumn 2026 I redesigned the website of Kuopion Perinnetuote Oy, a traditiona
 | | Before | After |
 |---|---|---|
 | Front page image size | 26 MB | 1.1 MB |
-| PageSpeed (mobile) | [fill in] | [fill in] |
 
 ### Other
 - Privacy policy updated to match the current site.
 - Great Taste badges are used according to the award rules (a badge is valid for 3 years).
-<!-- Add here only if finished and published: WooCommerce products, English version. -->
 
 ## Before and after
+
+Screenshots are in the `kuvat/` folder:
+- `kuvat/ennen/` = old site (before)
+- `kuvat/jalkeen/` = new site (after)
 
 ### Front page
 | Before | After |
 |---|---|
 | ![Front page before](kuvat/ennen/etusivu.png) | ![Front page after](kuvat/jalkeen/etusivu.png) |
 
+### Our Story
+| Before | After |
+|---|---|
+| ![Our Story before](kuvat/ennen/tarinamme.png) | ![Our Story after](kuvat/jalkeen/tarinamme.png) |
+
 ### Fish Pies
 | Before | After |
 |---|---|
 | ![Fish Pies before](kuvat/ennen/kalakukot.png) | ![Fish Pies after](kuvat/jalkeen/kalakukot.png) |
 
-<!-- Copy the same table for the other pages. -->
+### Fish Products
+| Before | After |
+|---|---|
+| ![Fish Products before](kuvat/ennen/kalatuotteet.png) | ![Fish Products after](kuvat/jalkeen/kalatuotteet.png) |
+
+### Contact
+| Before | After |
+|---|---|
+| ![Contact before](kuvat/ennen/yhteystiedot.png) | ![Contact after](kuvat/jalkeen/yhteystiedot.png) |
+
+### Pop-up sales points
+| Before | After |
+|---|---|
+| ![Pop-up before](kuvat/ennen/popup.png) | ![Pop-up after](kuvat/jalkeen/popup.png) |
+
+### Footer
+| Before | After |
+|---|---|
+| ![Footer before](kuvat/ennen/footer.png) | ![Footer after](kuvat/jalkeen/footer.png) |
 
 ## Code examples
 
@@ -86,4 +108,8 @@ The [`koodi/`](koodi/) folder contains examples of solutions I built:
 
 ## What I learned
 
-<!-- Write 3–5 points in your own words. -->
+- Image optimization has the biggest effect on speed: converting to WebP cut image size by almost 90%.
+- Building pages from separate modules makes later edits much easier than one large code block.
+- Loading third-party content, like YouTube, only when needed improves both speed and privacy.
+- Award badges have their own rules, so it is worth checking them before using them on a website.
+- A simple, consistent style across all pages makes the site feel clearer and easier to use.
