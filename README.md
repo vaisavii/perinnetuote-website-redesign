@@ -60,36 +60,36 @@ In autumn 2026 I redesigned the website of Kuopion Perinnetuote Oy, a traditiona
 
 ## Before and after
 
-Screenshots are in the `files/` folder. Files ending in `-uusi` show the new site.
+Screenshots of the old site are in the `files/vanhat-kuvat/` folder. Files in `files/` ending in `-uusi` show the new site.
 
 ### Front page
 | Before | After |
 |---|---|
-| ![Front page before](files/etusivu.jpg) | ![Front page after](files/etusivu-uusi.jpg) |
+| ![Front page before](files/vanhat-kuvat/etusivu.jpg) | ![Front page after](files/etusivu-uusi.jpg) |
 
 ### Our Story
 The old "Maku on paras myyntimies" page was replaced by the new Our Story page.
 
 | Before | After |
 |---|---|
-| ![Our Story before](files/tarinamme.jpg) | ![Our Story after](files/tarinamme-uusi.jpg) |
+| ![Our Story before](files/vanhat-kuvat/tarinamme.jpg) | ![Our Story after](files/tarinamme-uusi.jpg) |
 
 ### Fish Products
 | Before | After |
 |---|---|
-| ![Fish Products before](files/kalatuotteet.jpg) | ![Fish Products after](files/kalatuotteet-uusi.jpg) |
+| ![Fish Products before](files/vanhat-kuvat/kalatuotteet.jpg) | ![Fish Products after](files/kalatuotteet-uusi.jpg) |
 
 ### Fish Pies
 The old separate reheating guide page is now part of the new Fish Pies page.
 
 | Before | After |
 |---|---|
-| ![Reheating guide before](files/lammitysohje.jpg) | ![Fish Pies after](files/kalakukot-uusi.jpg) |
+| ![Reheating guide before](files/vanhat-kuvat/lammitysohje.jpg) | ![Fish Pies after](files/kalakukot-uusi.jpg) |
 
 ### Pop-up sales points
 | Before | After |
 |---|---|
-| ![Pop-up before](files/popup.jpg) | ![Pop-up after](files/popup-uusi.jpg) |
+| ![Pop-up before](files/vanhat-kuvat/popup.jpg) | ![Pop-up after](files/popup-uusi.jpg) |
 
 ### Contact
 ![Contact after](files/yhteystiedot-uusi.jpg)
