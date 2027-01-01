@@ -1,0 +1,33 @@
+<!-- YouTube facade: shows a thumbnail and play button; the actual video (youtube-nocookie) loads only when clicked. -->
+<div class="pt-yt" data-id="uQfnhS52vXw" data-title="Kalakukko-video 1">
+  <button type="button" class="pt-yt-nappi" aria-label="Toista video: Kalakukko-video 1">
+    <img src="https://i.ytimg.com/vi_webp/uQfnhS52vXw/maxresdefault.webp" alt="" onerror="this.onerror=null;this.src=this.src.replace('vi_webp','vi').replace('maxresdefault.webp','hqdefault.jpg')" loading="lazy" decoding="async" width="1280" height="720">
+    <svg class="pt-yt-play" viewBox="0 0 68 48" width="68" height="48" aria-hidden="true" focusable="false"><path class="pt-yt-pohja" d="M66.5 7.7c-.8-2.9-3-5.2-5.9-6C55.3.3 34 .3 34 .3s-21.3 0-26.6 1.4c-2.9.8-5.1 3.1-5.9 6C.1 13 .1 24 .1 24s0 11 1.4 16.3c.8 2.9 3 5.2 5.9 6C12.7 47.7 34 47.7 34 47.7s21.3 0 26.6-1.4c2.9-.8 5.1-3.1 5.9-6C67.9 35 67.9 24 67.9 24s0-11-1.4-16.3z"/><path d="M27 34V14l18 10z" fill="#fff"/></svg>
+  </button>
+</div>
+<style>
+.pt-yt{position:relative;width:100%;aspect-ratio:16/9;background:#1f1f1f;overflow:hidden}
+.pt-yt-nappi{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:none;cursor:pointer}
+.pt-yt .pt-yt-nappi img{position:absolute;inset:0;width:100%!important;height:100%!important;max-width:none;object-fit:cover;display:block;z-index:1}
+.pt-yt .pt-yt-play{position:absolute!important;left:50%!important;top:50%!important;width:68px!important;height:48px!important;margin:-24px 0 0 -34px!important;z-index:2;display:block!important}
+.pt-yt .pt-yt-pohja{fill:#f00;transition:fill .2s}
+.pt-yt-nappi:hover .pt-yt-pohja,.pt-yt-nappi:focus-visible .pt-yt-pohja{fill:#c00}
+.pt-yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+</style>
+<script>
+(function(){
+  document.querySelectorAll('.pt-yt').forEach(function(v){
+    if(v.dataset.valmis){return;}
+    v.dataset.valmis='1';
+    v.querySelector('.pt-yt-nappi').addEventListener('click',function(){
+      var f=document.createElement('iframe');
+      f.src='https://www.youtube-nocookie.com/embed/'+v.dataset.id+'?rel=0';
+      f.title=v.dataset.title;
+      f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+      f.allowFullscreen=true;
+      v.innerHTML='';
+      v.appendChild(f);
+    });
+  });
+})();
+</script>
