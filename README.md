@@ -3,7 +3,7 @@
 In autumn 2026 I redesigned the website of Kuopion Perinnetuote Oy, a traditional Finnish fish products company from Kuopio. This repository explains what the site looked like before, what I changed and why.
 
 **Website:** https://perinnetuote.fi
-**Author:** Viivi
+**Author:** Viivi Väisänen
 **Tools:** WordPress, Divi theme, custom CSS and JavaScript
 
 > This repository does not contain the website's source code. It includes before/after screenshots and examples of code I wrote.
